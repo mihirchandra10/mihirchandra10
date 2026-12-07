@@ -27,7 +27,7 @@
 ![Juniper SRX](https://img.shields.io/badge/Juniper-SRX-84B135?style=flat-square)
 ![IPsec](https://img.shields.io/badge/IPsec%20%7C%20IPS%20%7C%20UTM-security-555555?style=flat-square)
 
-**Cloud & Infrastructure as Code**
+**Cloud & Containers**
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
