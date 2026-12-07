@@ -1,6 +1,6 @@
 # Hi, I'm Mihir Chandra Paul 👋
 
-**Network engineer · Network security · Cloud & Infrastructure as Code**. I have 13+ years of experience designing, building, securing and running carrier, defense, government and enterprise networks.
+**Network engineer · Network security · Cloud & Infrastructure as Code**. I have 13+ years of experience designing, building, securing and running ISP, carrier, defense, government and enterpriseks.
 
 - 🌐 **Networking:** IIG/ISP carrier core, BGP, OSPF, MPLS, multi-site WAN, campus wireless and data center networks: Juniper · Cisco · Huawei · MikroTik · Ruckus etc.
 - 🛡️ **Network security:** Palo Alto, FortiGate and Juniper SRX firewalls, firewall HA, ACL, IPsec VPN, IPS/UTM, segmentation, DDoS mitigation
